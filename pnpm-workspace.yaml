@@ -1,0 +1,14 @@
+packages:
+  - backend
+  - frontend
+
+# Only these dependencies may run install scripts (supply-chain hardening).
+allowBuilds:
+  '@nestjs/core': true
+  '@prisma/engines': true
+  argon2: true
+  esbuild: true
+  prisma: true
+  # Telemetry / not required at install time — explicitly denied.
+  '@scarf/scarf': false
+  '@swc/core': false

@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+pnpm-lock.yaml
+backend/src/generated
+frontend/src/api/schema.d.ts
+**/migrations/**/*.sql

@@ -1,0 +1,13 @@
+// Prisma schema — Enterprise SaaS Management Platform
+// Models are added in Phase 3 (see docs/er-diagram.md).
+
+generator client {
+  provider               = "prisma-client"
+  output                 = "../src/generated/prisma"
+  moduleFormat           = "esm"
+  importFileExtension    = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
